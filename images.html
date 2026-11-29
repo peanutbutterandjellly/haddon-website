@@ -6,7 +6,7 @@
 	<link rel="icon" type="image/png" href="favicons/favicon3.gif">
 </head>
 
-<body>
+<body class="photography-page">
 
 <h1>Cool ideas images</h1>
 
@@ -19,7 +19,55 @@
 	<a href="shop.html">Shop</a>
   </nav>
 
-<p>I'm still working on this page.</p>
+
+<!-- this handles the search function and feelin lucky -->
+<div class="gallery-controls">
+    <input
+        type="search"
+        id="photo-search"
+        placeholder="who? where? when? color?"
+    >
+    <p id="photo-count"></p>
+	<button id="lucky-button">I'm feeling lucky!</button>
+
+	<!-- sorting -->
+     <div class="sorting-button">
+	 <label for="photo-sort">sort:</label>
+
+<select id="photo-sort">
+    <option value="newest">newer</option>
+    <option value="oldest">older</option>
+    <option value="random">whatever</option>
+</select>
+</div>
+</div>
+
+<div id="photo-gallery"></div>
+<p id="gallery-sentinel" hidden>
+    scroll for more cool ideas...
+</p>
+
+<!-- this does the lightbox for expanding photos -->
+<dialog id="photo-lightbox">
+
+    <button id="close-lightbox">X</button>
+
+    <img id="expanded-photo" alt="">
+
+    <p id="photo-caption"></p>
+
+    <p id="photo-date"></p>
+
+    <div id="photo-classifications"></div>
+
+	<div class="photo-navigation">
+    <button id="previous-photo"> &lt;- Previous</button>
+    <span id="photo-position"></span>
+    <button id="next-photo">Next -&gt;</button>
+	</div>
+
+</dialog>
+<script src="gallery.js" defer></script>
 
 </body>
 </html>
