@@ -122,6 +122,8 @@ for file in sorted(gallery.iterdir()):
             category, separator, value = tag.text.partition("/")
 
             category = category.lower()
+            if category == "category":
+                  category = "type"
 
             if separator and category in ["people", "location", "things", "color", "type" ]:
                 photo[category].append(value)
